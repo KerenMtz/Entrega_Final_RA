@@ -36,4 +36,4 @@ Observación y recorrido en escena: Mover el dispositivo/visor o ajustar la vist
 https://app.notion.com/p/GDD-Inicial-Aplicaci-n-de-AR-Completo-3f83b28a9fb9802886e6f2bea0b494f9?source=copy_link
 
 ## Enlace a Video de Pruebas
-
+https://drive.google.com/file/d/1ZnADZ-qTJBxVT7fKb-ThQZKISmNHYptW/view?usp=sharing
